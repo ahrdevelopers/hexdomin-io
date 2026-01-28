@@ -1,0 +1,63 @@
+{"frames": {
+
+"icon-match":
+{
+	"frame": {"x":1,"y":365,"w":108,"h":143},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":19,"w":108,"h":143},
+	"sourceSize": {"w":128,"h":180}
+},
+"icon-resources":
+{
+	"frame": {"x":131,"y":1,"w":122,"h":122},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":29,"w":122,"h":122},
+	"sourceSize": {"w":128,"h":180}
+},
+"icon-ruler":
+{
+	"frame": {"x":131,"y":125,"w":121,"h":95},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":36,"w":121,"h":95},
+	"sourceSize": {"w":128,"h":180}
+},
+"icon-territory":
+{
+	"frame": {"x":131,"y":222,"w":116,"h":126},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":23,"w":116,"h":126},
+	"sourceSize": {"w":128,"h":180}
+},
+"level2":
+{
+	"frame": {"x":1,"y":1,"w":128,"h":180},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":180},
+	"sourceSize": {"w":128,"h":180}
+},
+"level3":
+{
+	"frame": {"x":1,"y":183,"w":128,"h":180},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":180},
+	"sourceSize": {"w":128,"h":180}
+}},
+"animations": {
+	"level": ["level2","level3"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "cards.png",
+	"format": "RGBA8888",
+	"size": {"w":256,"h":512},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:da728a727c4cea2cfbd4ce879b840440:9dfcaf07d75b3f57019ebccc46b60157:8056528aade6b91f4a89f8c9da7f2d4c$"
+}
+}

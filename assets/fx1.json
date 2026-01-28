@@ -1,0 +1,51 @@
+{"frames": {
+
+"particles/dust":
+{
+	"frame": {"x":1,"y":1,"w":44,"h":44},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":44,"h":44},
+	"sourceSize": {"w":44,"h":44},
+	"anchor": {"x":0,"y":0}
+},
+"particles/test01":
+{
+	"frame": {"x":47,"y":1,"w":13,"h":11},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":3,"w":13,"h":11},
+	"sourceSize": {"w":16,"h":16},
+	"anchor": {"x":0,"y":0}
+},
+"particles/test02":
+{
+	"frame": {"x":47,"y":14,"w":13,"h":10},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":13,"h":10},
+	"sourceSize": {"w":16,"h":16},
+	"anchor": {"x":0,"y":0}
+},
+"particles/test03":
+{
+	"frame": {"x":47,"y":26,"w":8,"h":7},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":4,"w":8,"h":7},
+	"sourceSize": {"w":16,"h":16},
+	"anchor": {"x":0,"y":0}
+}},
+"animations": {
+	"particles/test": ["particles/test01","particles/test02","particles/test03"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "fx1.png",
+	"format": "RGBA8888",
+	"size": {"w":64,"h":64},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:9f238e28aabea77614497fca57071940:f1280bbd5182df794c976a8655a279bc:d10c1b5eb4bc65126fba7bcaaca10a2a$"
+}
+}

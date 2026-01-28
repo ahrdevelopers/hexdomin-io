@@ -1,0 +1,78 @@
+{"frames": {
+
+"league/0":
+{
+	"frame": {"x":161,"y":1,"w":161,"h":167},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":0,"w":161,"h":167},
+	"sourceSize": {"w":167,"h":167},
+	"anchor": {"x":0,"y":0}
+},
+"league/1":
+{
+	"frame": {"x":324,"y":1,"w":150,"h":167},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":0,"w":150,"h":167},
+	"sourceSize": {"w":167,"h":167},
+	"anchor": {"x":0,"y":0}
+},
+"league/2":
+{
+	"frame": {"x":300,"y":170,"w":148,"h":167},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":0,"w":148,"h":167},
+	"sourceSize": {"w":167,"h":167},
+	"anchor": {"x":0,"y":0}
+},
+"league/3":
+{
+	"frame": {"x":300,"y":339,"w":139,"h":167},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":0,"w":139,"h":167},
+	"sourceSize": {"w":167,"h":167},
+	"anchor": {"x":0,"y":0}
+},
+"league/4":
+{
+	"frame": {"x":155,"y":184,"w":143,"h":177},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":3,"w":143,"h":177},
+	"sourceSize": {"w":150,"h":183},
+	"anchor": {"x":0,"y":0}
+},
+"league/5":
+{
+	"frame": {"x":1,"y":184,"w":152,"h":181},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":4,"w":152,"h":181},
+	"sourceSize": {"w":158,"h":188},
+	"anchor": {"x":0,"y":0}
+},
+"league/6":
+{
+	"frame": {"x":1,"y":1,"w":158,"h":181},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":6,"w":158,"h":181},
+	"sourceSize": {"w":166,"h":191},
+	"anchor": {"x":0,"y":0}
+}},
+"animations": {
+	"league": ["league/0","league/1","league/2","league/3","league/4","league/5","league/6"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "badges.png",
+	"format": "RGBA8888",
+	"size": {"w":512,"h":512},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:987a1219575fa2a1b1df51f04bffcd1c:15cb29ffa4f6e9e32b3b491498731aee:3abc05b1d0f612baca4d4ed9dcc38949$"
+}
+}
